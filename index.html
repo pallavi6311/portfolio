@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pallavi P | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- animated gradient background -->
+  <div id="animated-bg" aria-hidden="true"></div>
+
+  <!-- header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">Pallavi <span>P</span></a>
+
+      <button id="nav-toggle" class="nav-toggle" aria-label="Open navigation">
+        <span class="burger"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a class="nav-link active" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#certificates">Certificates</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="panel hero">
+      <div class="container hero-inner">
+        <div class="hero-photo">
+          <img src="pallavi.jpg" alt="Pallavi Photo" />
+        </div>
+
+        <div class="hero-content">
+          <h1>Hi, I’m <span class="accent">Pallavi P</span></h1>
+          <h2 class="typing-line"><span id="typing"></span><span class="cursor">|</span></h2>
+          <p class="lead">Computer Science student passionate about frontend development, IoT and practical AI solutions.</p>
+
+          <div class="hero-cta">
+            <a class="btn primary" href="Pallavi_P_Resume.pdf" download>Download Resume</a>
+            <a class="btn ghost" href="#projects">View Projects</a>
+          </div>
+
+          <div class="quick-links">
+            <a href="https://github.com/pallavi6311" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/pallavi-p-841515331" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="panel reveal">
+      <div class="container">
+        <h2>About Me</h2>
+        <p>I am a Computer Science student at K. Ramakrishnan College of Engineering. I build accessible web apps and sensor-driven systems — examples include a Smart Wheelchair rain-cover system, Anti-Bike Theft system, and an AI gesture recognition prototype. I enjoy turning ideas into working prototypes and improving UX for real users.</p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="panel reveal">
+      <div class="container">
+        <h2>Skills</h2>
+
+        <div class="skills-grid">
+          <div class="skill-bars">
+            <div class="skill-row">
+              <div class="skill-title">HTML</div>
+              <div class="skill-bar"><div class="skill-progress" data-percent="92%"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-title">CSS</div>
+              <div class="skill-bar"><div class="skill-progress" data-percent="88%"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-title">Java (Basics)</div>
+              <div class="skill-bar"><div class="skill-progress" data-percent="72%"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-title">Python</div>
+              <div class="skill-bar"><div class="skill-progress" data-percent="82%"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-title">SQL</div>
+              <div class="skill-bar"><div class="skill-progress" data-percent="75%"></div></div>
+            </div>
+        
+          </div>
+
+          <div class="skill-info">
+            <h3>Languages Known</h3>
+            <ul class="languages">
+              <li><strong>Tamil</strong> — Native</li>
+              <li><strong>English</strong> — Professional</li>
+              <li><strong>Japanese</strong> — Elementary (JLPT N5)</li>
+            </ul>
+
+            <h3>Tools & Libraries</h3>
+            <div class="tags">
+              <span>OpenCV</span><span>Mediapipe</span><span>Arduino</span><span>Git</span><span>VSCode</span><span>XAMPP</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="panel reveal">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="grid cards">
+          <article class="card">
+            <h3>Smart Wheelchair System</h3>
+            <p>Sensor-driven wheelchair that deploys a transparent cover in rain and alerts for obstacles (Arduino + Rain sensor + Servo).</p>
+            <a href="https://github.com/pallavi6311/smart-wheelchair" target="_blank" rel="noopener">View on GitHub</a>
+          </article>
+
+          <article class="card">
+            <h3>Anti-Bike Theft System</h3>
+            <p>Simulated real-time theft prevention: motion alerts, GPS link, buzzer and automatic wheel locking logic.</p>
+            <a href="#" target="_blank" rel="noopener">Demo description</a>
+          </article>
+
+          <article class="card">
+            <h3>Gesture Recognition</h3>
+            <p>Hand & face gesture controls using OpenCV and Mediapipe — for hands-free control scenarios.</p>
+            <a href="https://github.com/pallavi6311/gestures" target="_blank" rel="noopener">View on GitHub</a>
+          </article>
+
+          <article class="card">
+            <h3>Job Portal</h3>
+            <p>MySQL based job portal for students and small employers with CRUD features and resume upload.</p>
+            <a href="https://github.com/pallavi6311/Job-portal" target="_blank" rel="noopener">View on GitHub</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section id="certificates" class="panel reveal">
+      <div class="container">
+        <h2>Certificates</h2>
+        <p class="center-note">Selected certifications that reflect my technical learning and hands-on project experience.</p>
+
+        <div class="grid certs">
+          <div class="card cert">
+            <img class="cert-thumb" src="jlpt.jpg" alt="JLPT N5 certificate" />
+            <h3>JLPT N5 — Japanese Language</h3>
+            <p><strong> Demonstrates basic Japanese reading and listening skills (N5)</strong>.</p>
+            <button class="view-btn" data-src="jlpt.jpg" data-caption="JLPT N5 — Score: 186/200">Preview</button>
+          </div>
+
+          <div class="card cert">
+            <img class="cert-thumb" src="cloud.jpg" alt="Cloud Computing NPTEL" />
+            <h3>Cloud Computing — NPTEL</h3>
+            <p>Completed NPTEL course: virtualization, cloud architecture, and practical examples used in distributed systems.</p>
+            <button class="view-btn" data-src="cloud.jpg" data-caption="Cloud Computing — NPTEL">Preview</button>
+          </div>
+
+          <div class="card cert">
+            <img class="cert-thumb" src="data.jpg" alt="Data Analytics" />
+            <h3>Data Analytics</h3>
+            <p>Practical data analysis and visualization with Python + spreadsheets to extract insights from datasets.</p>
+            <button class="view-btn" data-src="data.jpg" data-caption="Data Analytics Certificate">Preview</button>
+          </div>
+
+          <div class="card cert">
+            <img class="cert-thumb" src="iot.jpg" alt="IoT NPTEL" />
+            <h3>Internet of Things — NPTEL</h3>
+            <p>Fundamentals of sensors, microcontrollers and integration — applied in embedded and automation projects.</p>
+            <button class="view-btn" data-src="iot.jpg" data-caption="IoT — NPTEL">Preview</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="panel reveal">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:xig1pallavi.p@gmail.com">xig1pallavi.p@gmail.com</a></p>
+        <p>Phone: <a href="tel:+919361013211">+91 93610 13211</a></p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/pallavi-p-841515331" target="_blank" rel="noopener">linkedin.com/in/pallavi-p-841515331</a></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" aria-hidden="true">
+    <div class="lightbox-inner">
+      <button id="lightbox-close" aria-label="Close">✕</button>
+      <img id="lightbox-img" src="" alt="certificate preview" />
+      <p id="lightbox-caption" class="center-note"></p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Pallavi P — Built with care.</p>
+    </div>
+  </footer>
+</body>
+</html>
